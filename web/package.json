@@ -11,16 +11,16 @@
   "dependencies": {
     "@mdi/font": "^5.9.55",
     "ansi-to-html": "^0.7.2",
-    "axios": "^0.28.0",
+    "axios": "^0.30.3",
     "core-js": "^3.23.2",
     "cron-parser": "^4.9.0",
     "moment": "^2.29.4",
-    "vue": "^2.6.14",
+    "vue": "^3.0.0",
     "vue-codemirror": "^4.0.6",
     "vue-i18n": "^8.18.2",
     "vue-router": "^3.5.4",
     "vuedraggable": "^2.24.3",
-    "vuetify": "^2.6.10"
+    "vuetify": "^4.0.2"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "^5.0.6",
@@ -37,14 +37,14 @@
     "eslint-plugin-vue": "^9.1.1",
     "eslint-plugin-vuejs-accessibility": "^1.2.0",
     "glob-parent": ">=5.1.2",
-    "nanoid": ">=3.1.31",
+    "nanoid": ">=5.0.9",
     "nyc": "^15.1.0",
     "sass": "~1.32.12",
     "sass-loader": "^13.0.0",
     "stylus": "^0.54.8",
     "stylus-loader": "^3.0.2",
-    "vue-cli-plugin-vuetify": "~2.0.7",
-    "vue-template-compiler": "^2.6.14",
+    "vue-cli-plugin-vuetify": "~2.5.8",
+    "vue-template-compiler": "^2.7.16",
     "vuetify-loader": "^1.8.0"
   }
 }
